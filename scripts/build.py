@@ -28,6 +28,6 @@ for policy in sorted(policies):
         text = "# Generated: edit data/domains.json, then run scripts/build.py\n"
         text += "\n".join(lines) + "\n" if client == "shadowrocket" else "payload:\n" + "".join("  - '" + x + "'\n" for x in lines)
         out.write_text(text, encoding="utf-8", newline="\n")
-        manifest[str(out.relative_to(ROOT))] = {"rules": len(lines), "sha256": hashlib.sha256(text.encode()).hexdigest()}
+        manifest[out.relative_to(ROOT).as_posix()] = {"rules": len(lines), "sha256": hashlib.sha256(text.encode()).hexdigest()}
 (ROOT / "dist/manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n")
 print(json.dumps({"validated_domains": len(entries), "policies": len(policies), "artifacts": len(manifest), "phone_validated": False}))
