@@ -1,0 +1,104 @@
+{
+  "checked_on": "2026-12-02",
+  "repositories": [
+    {
+      "repository": "blackmatrix7/ios_rule_script",
+      "default_branch": "master",
+      "pushed_at": "2026-10-27T21:45:44Z",
+      "archived": true,
+      "license": "GPL-2.0",
+      "checked": true
+    },
+    {
+      "repository": "MetaCubeX/meta-rules-dat",
+      "default_branch": "master",
+      "pushed_at": "2026-12-01T11:05:35Z",
+      "archived": false,
+      "license": "GPL-3.0",
+      "checked": true
+    },
+    {
+      "repository": "Repcz/Tool",
+      "default_branch": "X",
+      "pushed_at": "2026-12-02T01:21:19Z",
+      "archived": false,
+      "license": "MIT",
+      "checked": true
+    },
+    {
+      "repository": "Loyalsoldier/clash-rules",
+      "default_branch": "master",
+      "pushed_at": "2026-12-01T22:37:14Z",
+      "archived": false,
+      "license": "GPL-3.0",
+      "checked": true
+    },
+    {
+      "repository": "yonggekkk/argosbx",
+      "default_branch": "main",
+      "pushed_at": "2026-12-02T00:33:29Z",
+      "archived": false,
+      "license": "GPL-3.0",
+      "checked": true
+    }
+  ],
+  "sources": [
+    {
+      "name": "WeChat",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/WeChat/WeChat.list",
+      "rules": 33,
+      "sha256": "c48cebb11ccc41a56a22560b83c64bf0efdf9c598128da3771f36fe591a0924e",
+      "ok": true
+    },
+    {
+      "name": "AliPay",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/AliPay/AliPay.list",
+      "rules": 21,
+      "sha256": "23d7ca5404f4795d485b4ea700f45e1d94f2dbf0f2871eeca5298cfce81ff5be",
+      "ok": true
+    },
+    {
+      "name": "JingDong",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/JingDong/JingDong.list",
+      "rules": 249,
+      "sha256": "0b7a01784c5dfdb1a18d9051f4872c4078c6d5deb6a24f71bfe2bc06d96bb02a",
+      "ok": true
+    },
+    {
+      "name": "ChinaMobile",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaMobile/ChinaMobile.list",
+      "rules": 38,
+      "sha256": "8aa8078a08299feee81b6927c4f0ac82b91df9c1ed96012dc5c1e78fa324c8fb",
+      "ok": true
+    },
+    {
+      "name": "ChinaUnicom",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaUnicom/ChinaUnicom.list",
+      "rules": 34,
+      "sha256": "ece90d6c9bbd29377e65a7aa1301e47c77b62f2fe9ba0955c938faf2976768dd",
+      "ok": true
+    },
+    {
+      "name": "CMB",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/CMB/CMB.list",
+      "rules": 38,
+      "sha256": "f74e32d571eb603904e33e5cd965c820063c60ab9b1bc9439df588aeac39fea6",
+      "ok": true
+    },
+    {
+      "name": "ABC",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ABC/ABC.list",
+      "rules": 6,
+      "sha256": "695955a9cef29d62b733dcbd77047f3958d8f6c42149dc89c4241ca456fcde06",
+      "ok": true
+    },
+    {
+      "name": "ICBC",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ICBC/ICBC.list",
+      "rules": 58,
+      "sha256": "24021bd1f25cf7457211197ba9ee8d60e4607d2a72d7fda6686c6616d89234c8",
+      "ok": true
+    }
+  ],
+  "auto_merge": false
+}
