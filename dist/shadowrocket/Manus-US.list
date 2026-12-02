@@ -1,0 +1,9 @@
+# Generated: edit data/domains.json, then run scripts/build.py
+DOMAIN,d1oupeiobkpcny.cloudfront.net
+DOMAIN,manus.go.link
+DOMAIN,sentry.prod.ops.butterfly-effect.dev
+DOMAIN-SUFFIX,cue.im
+DOMAIN-SUFFIX,manus.ai
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manus.space
+DOMAIN-SUFFIX,manuscdn.com

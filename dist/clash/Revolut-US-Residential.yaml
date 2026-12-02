@@ -1,0 +1,4 @@
+# Generated: edit data/domains.json, then run scripts/build.py
+payload:
+  - 'DOMAIN-SUFFIX,revolut.com'
+  - 'DOMAIN-SUFFIX,revolut.me'

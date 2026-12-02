@@ -1,0 +1,3 @@
+# Generated: edit data/domains.json, then run scripts/build.py
+payload:
+  - 'DOMAIN-SUFFIX,majority.com'

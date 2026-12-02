@@ -1,0 +1,15 @@
+# Generated: edit data/domains.json, then run scripts/build.py
+payload:
+  - 'DOMAIN-SUFFIX,ibkr.com'
+  - 'DOMAIN-SUFFIX,ibkr.com.cn'
+  - 'DOMAIN-SUFFIX,ibllc.com'
+  - 'DOMAIN-SUFFIX,ibllc.com.cn'
+  - 'DOMAIN-SUFFIX,interactivebrokers.ca'
+  - 'DOMAIN-SUFFIX,interactivebrokers.co.in'
+  - 'DOMAIN-SUFFIX,interactivebrokers.co.uk'
+  - 'DOMAIN-SUFFIX,interactivebrokers.com'
+  - 'DOMAIN-SUFFIX,interactivebrokers.com.au'
+  - 'DOMAIN-SUFFIX,interactivebrokers.com.hk'
+  - 'DOMAIN-SUFFIX,interactivebrokers.com.sg'
+  - 'DOMAIN-SUFFIX,interactivebrokers.hk'
+  - 'DOMAIN-SUFFIX,interactivebrokers.ie'

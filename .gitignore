@@ -1,0 +1,7 @@
+__pycache__/
+*.private.*
+.env*
+*.db
+*.pem
+*.key
+upstream-cache/

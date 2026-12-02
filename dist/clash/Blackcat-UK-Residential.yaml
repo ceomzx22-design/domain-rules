@@ -1,0 +1,6 @@
+# Generated: edit data/domains.json, then run scripts/build.py
+payload:
+  - 'DOMAIN,bbc-get-app.onelink.me'
+  - 'DOMAIN,blackcatcard.page.link'
+  - 'DOMAIN-SUFFIX,blackcat.app'
+  - 'DOMAIN-SUFFIX,blackcatcard.com'

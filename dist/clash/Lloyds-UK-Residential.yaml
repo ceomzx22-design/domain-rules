@@ -1,0 +1,6 @@
+# Generated: edit data/domains.json, then run scripts/build.py
+payload:
+  - 'DOMAIN,lloyds.insuremotor.co.uk'
+  - 'DOMAIN-SUFFIX,lloydsbank.co.uk'
+  - 'DOMAIN-SUFFIX,lloydsbank.com'
+  - 'DOMAIN-SUFFIX,lloydsbankinggroup.com'

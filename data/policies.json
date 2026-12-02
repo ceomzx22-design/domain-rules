@@ -1,0 +1,72 @@
+{
+  "Altery-UK-Residential": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "Blackcat-UK-Residential": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "Capital One-US-Residential": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "HongKong-Banks": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "IBKR-US": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "Kikoff-US": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "LemFi-UK-Residential": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "Lloyds-UK-Residential": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "Majority-US-Residential": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "Manus-US": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "Monzo-UK-Residential": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "Revolut-US-Residential": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "Shared-US": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "TransferGo-UK-Residential": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  }
+}

@@ -1,0 +1,5 @@
+# Generated: edit data/domains.json, then run scripts/build.py
+payload:
+  - 'DOMAIN-SUFFIX,stripe.com'
+  - 'DOMAIN-SUFFIX,stripe.network'
+  - 'DOMAIN-SUFFIX,stripecdn.com'

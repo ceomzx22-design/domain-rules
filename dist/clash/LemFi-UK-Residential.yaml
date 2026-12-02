@@ -1,0 +1,5 @@
+# Generated: edit data/domains.json, then run scripts/build.py
+payload:
+  - 'DOMAIN,d1c5a9xrl5sbk8.cloudfront.net'
+  - 'DOMAIN,lemfi.onelink.me'
+  - 'DOMAIN-SUFFIX,lemfi.com'

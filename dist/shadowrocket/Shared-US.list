@@ -1,0 +1,4 @@
+# Generated: edit data/domains.json, then run scripts/build.py
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com

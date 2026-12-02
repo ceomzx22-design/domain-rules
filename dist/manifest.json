@@ -1,0 +1,114 @@
+{
+  "dist\\shadowrocket\\Altery-UK-Residential.list": {
+    "rules": 1,
+    "sha256": "5e321c4229586a4f8504c070a29ceaf477b88c5dacbe99b2253b464b99408c7c"
+  },
+  "dist\\clash\\Altery-UK-Residential.yaml": {
+    "rules": 1,
+    "sha256": "d0e89a0d5f3d322386b51871f804a3e78f338480d4c8a814a064f483056b9fbe"
+  },
+  "dist\\shadowrocket\\Blackcat-UK-Residential.list": {
+    "rules": 4,
+    "sha256": "190a58fdc7386d63636686c5d67f70c3fe271a3f732cebbc2eea1222e32589a8"
+  },
+  "dist\\clash\\Blackcat-UK-Residential.yaml": {
+    "rules": 4,
+    "sha256": "01cc28dcd6bbc04e1c2132092ec0d3239ebd98484bd3904d6213567be1775072"
+  },
+  "dist\\shadowrocket\\Capital-One-US-Residential.list": {
+    "rules": 6,
+    "sha256": "987fa8f84dea65a069b5291552e37736df2cb6b5afe856bfa2d90d7bde2e8437"
+  },
+  "dist\\clash\\Capital-One-US-Residential.yaml": {
+    "rules": 6,
+    "sha256": "f98771e47fd7c1a9372f5eceb28f15dc24e875029d75da09a406dd4711bd37b6"
+  },
+  "dist\\shadowrocket\\HongKong-Banks.list": {
+    "rules": 1,
+    "sha256": "3947388a0c16aefc72be8d890ce8b3075aa14eeae2356591bf4ac5f3a2160bd8"
+  },
+  "dist\\clash\\HongKong-Banks.yaml": {
+    "rules": 1,
+    "sha256": "5edf6a733e0eeed650e4103a2aad3326448eb63fd6c62410434f9b423be8c02c"
+  },
+  "dist\\shadowrocket\\IBKR-US.list": {
+    "rules": 13,
+    "sha256": "2637eacfbd7b24338dc408f9d297ee1e660542040ebd43a0bce46a282d4255d5"
+  },
+  "dist\\clash\\IBKR-US.yaml": {
+    "rules": 13,
+    "sha256": "aed663eeae441b14a907db24d7785e52211e7ff1fd3410ce9cf2da778a9b2e14"
+  },
+  "dist\\shadowrocket\\Kikoff-US.list": {
+    "rules": 1,
+    "sha256": "28ea486884b85e37be4a5f70b8c7e0bc6e7b67fe682de9dbf2849db861c3248f"
+  },
+  "dist\\clash\\Kikoff-US.yaml": {
+    "rules": 1,
+    "sha256": "f69bcc8c777f1729fb80e022d970d28d59a637744d8bff5f8b8abee39bf33967"
+  },
+  "dist\\shadowrocket\\LemFi-UK-Residential.list": {
+    "rules": 3,
+    "sha256": "c10a313e7275b308e929a98bbd0cc565d75ae5b57bdb3b5a6872232af619ac02"
+  },
+  "dist\\clash\\LemFi-UK-Residential.yaml": {
+    "rules": 3,
+    "sha256": "2968100627e7b814a80760dabf69c53c37479a4d8bcdbaf751a41f7bb30763c9"
+  },
+  "dist\\shadowrocket\\Lloyds-UK-Residential.list": {
+    "rules": 4,
+    "sha256": "b8e1f690ec53613c89513b6723dffcc93fc8c40506894b8a4756f9b2377a8b14"
+  },
+  "dist\\clash\\Lloyds-UK-Residential.yaml": {
+    "rules": 4,
+    "sha256": "d3c805326bab4d0fcadf74e2763ae7796a4d681216872af42ed3060124c6d690"
+  },
+  "dist\\shadowrocket\\Majority-US-Residential.list": {
+    "rules": 1,
+    "sha256": "d3e36b001d29a9fb49636def5fe60d0d6584b630e24ecaa6ae6b31bcfdb3808e"
+  },
+  "dist\\clash\\Majority-US-Residential.yaml": {
+    "rules": 1,
+    "sha256": "7aaa3416876f27497306eb4f14609bbe0e088726577cc863aabecc6ecc31050d"
+  },
+  "dist\\shadowrocket\\Manus-US.list": {
+    "rules": 8,
+    "sha256": "19bf20e7784e87c6ca23846d492a9b2652bcab2553a29faa3ba9783744de5b25"
+  },
+  "dist\\clash\\Manus-US.yaml": {
+    "rules": 8,
+    "sha256": "86a5c1fccdb42491f6a0c8c6ece01a967044ffd2a1bb67305cc6f1317f64f47d"
+  },
+  "dist\\shadowrocket\\Monzo-UK-Residential.list": {
+    "rules": 1,
+    "sha256": "757f6eafe9ae20f3dc35bf9fd57a15c77dd1064d4a656ca807c9157b12be0f18"
+  },
+  "dist\\clash\\Monzo-UK-Residential.yaml": {
+    "rules": 1,
+    "sha256": "b7d212424d0619d37877b78f3dfd07445edfcfa2d8d1e7e8d91103076472c482"
+  },
+  "dist\\shadowrocket\\Revolut-US-Residential.list": {
+    "rules": 2,
+    "sha256": "c86fa443526e30b790a487bee4828ec6bb72caa7aca998aa3a76b2082cda4ec7"
+  },
+  "dist\\clash\\Revolut-US-Residential.yaml": {
+    "rules": 2,
+    "sha256": "c24751e474527046bb19b5bcec58e8530af358be87f76e18260c8be91c4616b9"
+  },
+  "dist\\shadowrocket\\Shared-US.list": {
+    "rules": 3,
+    "sha256": "862bdd2bc93ed95c29ff428e3bc888a8f16e916906626823d6fb938d8dae08ea"
+  },
+  "dist\\clash\\Shared-US.yaml": {
+    "rules": 3,
+    "sha256": "24cce0b75276902ab609e42cf5d8180b907d2f25d45ec3ec2732ae824a3cb7db"
+  },
+  "dist\\shadowrocket\\TransferGo-UK-Residential.list": {
+    "rules": 2,
+    "sha256": "e4b09f8fe4917114005dd8aeb844d60a1ec2d75be447dd3008e5bda9a3984d13"
+  },
+  "dist\\clash\\TransferGo-UK-Residential.yaml": {
+    "rules": 2,
+    "sha256": "9b733db06e35a874b2acc2606c17feace549b2a9931520c950dc37813e3bb93a"
+  }
+}

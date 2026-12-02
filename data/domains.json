@@ -1,0 +1,659 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "manus.im",
+      "policy": "Manus-US",
+      "evidence": [
+        "https://manus.im/",
+        "https://cue.im/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "manuscdn.com",
+      "policy": "Manus-US",
+      "evidence": [
+        "https://manus.im/",
+        "https://cue.im/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "cue.im",
+      "policy": "Manus-US",
+      "evidence": [
+        "https://manus.im/",
+        "https://cue.im/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "manus.ai",
+      "policy": "Manus-US",
+      "evidence": [
+        "https://manus.im/",
+        "https://cue.im/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "manus.space",
+      "policy": "Manus-US",
+      "evidence": [
+        "https://manus.im/",
+        "https://cue.im/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "manus.go.link",
+      "policy": "Manus-US",
+      "evidence": [
+        "https://manus.im/",
+        "https://cue.im/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "d1oupeiobkpcny.cloudfront.net",
+      "policy": "Manus-US",
+      "evidence": [
+        "https://manus.im/",
+        "https://cue.im/"
+      ],
+      "status": "reviewed-source",
+      "shared": true,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "sentry.prod.ops.butterfly-effect.dev",
+      "policy": "Manus-US",
+      "evidence": [
+        "https://manus.im/",
+        "https://cue.im/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "interactivebrokers.com",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "interactivebrokers.ca",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "interactivebrokers.ie",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "interactivebrokers.co.uk",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "interactivebrokers.co.in",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "interactivebrokers.com.hk",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "interactivebrokers.hk",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "interactivebrokers.com.sg",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "interactivebrokers.com.au",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "ibkr.com",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "ibkr.com.cn",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "ibllc.com",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "ibllc.com.cn",
+      "policy": "IBKR-US",
+      "evidence": [
+        "https://www.interactivebrokers.com/support/faq/content/1179651256"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "revolut.me",
+      "policy": "Revolut-US-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "capitalonetravel.com",
+      "policy": "Capital One-US-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "capitaloneshopping.com",
+      "policy": "Capital One-US-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "capitaloneoffers.com",
+      "policy": "Capital One-US-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "d6tizftlrpuof.cloudfront.net",
+      "policy": "Capital One-US-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": true,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "lemfi.onelink.me",
+      "policy": "LemFi-UK-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": true,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "d1c5a9xrl5sbk8.cloudfront.net",
+      "policy": "LemFi-UK-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": true,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "transfergo.onelink.me",
+      "policy": "TransferGo-UK-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": true,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "bbc-get-app.onelink.me",
+      "policy": "Blackcat-UK-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": true,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "blackcatcard.page.link",
+      "policy": "Blackcat-UK-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "lloydsbankinggroup.com",
+      "policy": "Lloyds-UK-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "lloyds.insuremotor.co.uk",
+      "policy": "Lloyds-UK-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "capitalonegslbex.com",
+      "policy": "Capital One-US-Residential",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "stripe.com",
+      "policy": "Shared-US",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": true,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "stripe.network",
+      "policy": "Shared-US",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": true,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "stripecdn.com",
+      "policy": "Shared-US",
+      "evidence": [
+        "https://capitalone.com",
+        "https://lemfi.com",
+        "https://transfergo.com",
+        "https://blackcatcard.com",
+        "https://lloydsbank.com",
+        "https://help.revolut.com/help/transfers/payment-links/revolut-me-link/",
+        "https://github.com/cyberhandyman/Surge-CapitalOne"
+      ],
+      "status": "reviewed-source",
+      "shared": true,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "revolut.com",
+      "policy": "Revolut-US-Residential",
+      "evidence": [
+        "https://revolut.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "capitalone.com",
+      "policy": "Capital One-US-Residential",
+      "evidence": [
+        "https://capitalone.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "majority.com",
+      "policy": "Majority-US-Residential",
+      "evidence": [
+        "https://majority.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "monzo.com",
+      "policy": "Monzo-UK-Residential",
+      "evidence": [
+        "https://monzo.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "lloydsbank.com",
+      "policy": "Lloyds-UK-Residential",
+      "evidence": [
+        "https://lloydsbank.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "lloydsbank.co.uk",
+      "policy": "Lloyds-UK-Residential",
+      "evidence": [
+        "https://lloydsbank.co.uk/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "lemfi.com",
+      "policy": "LemFi-UK-Residential",
+      "evidence": [
+        "https://lemfi.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "transfergo.com",
+      "policy": "TransferGo-UK-Residential",
+      "evidence": [
+        "https://transfergo.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "blackcat.app",
+      "policy": "Blackcat-UK-Residential",
+      "evidence": [
+        "https://blackcat.app/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "blackcatcard.com",
+      "policy": "Blackcat-UK-Residential",
+      "evidence": [
+        "https://blackcatcard.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "altery.com",
+      "policy": "Altery-UK-Residential",
+      "evidence": [
+        "https://altery.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "kikoff.com",
+      "policy": "Kikoff-US",
+      "evidence": [
+        "https://kikoff.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "bochk.com",
+      "policy": "HongKong-Banks",
+      "evidence": [
+        "https://bochk.com/"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    }
+  ]
+}

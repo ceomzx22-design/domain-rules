@@ -1,0 +1,66 @@
+[
+  {
+    "name": "WeChat",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/WeChat/WeChat.list",
+    "policy": "DIRECT",
+    "enabled_for_auto_merge": false,
+    "source_project": "blackmatrix7/ios_rule_script",
+    "license_review_required": true
+  },
+  {
+    "name": "AliPay",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/AliPay/AliPay.list",
+    "policy": "DIRECT",
+    "enabled_for_auto_merge": false,
+    "source_project": "blackmatrix7/ios_rule_script",
+    "license_review_required": true
+  },
+  {
+    "name": "JingDong",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/JingDong/JingDong.list",
+    "policy": "DIRECT",
+    "enabled_for_auto_merge": false,
+    "source_project": "blackmatrix7/ios_rule_script",
+    "license_review_required": true
+  },
+  {
+    "name": "ChinaMobile",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaMobile/ChinaMobile.list",
+    "policy": "DIRECT",
+    "enabled_for_auto_merge": false,
+    "source_project": "blackmatrix7/ios_rule_script",
+    "license_review_required": true
+  },
+  {
+    "name": "ChinaUnicom",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ChinaUnicom/ChinaUnicom.list",
+    "policy": "DIRECT",
+    "enabled_for_auto_merge": false,
+    "source_project": "blackmatrix7/ios_rule_script",
+    "license_review_required": true
+  },
+  {
+    "name": "CMB",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/CMB/CMB.list",
+    "policy": "DIRECT",
+    "enabled_for_auto_merge": false,
+    "source_project": "blackmatrix7/ios_rule_script",
+    "license_review_required": true
+  },
+  {
+    "name": "ABC",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ABC/ABC.list",
+    "policy": "DIRECT",
+    "enabled_for_auto_merge": false,
+    "source_project": "blackmatrix7/ios_rule_script",
+    "license_review_required": true
+  },
+  {
+    "name": "ICBC",
+    "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ICBC/ICBC.list",
+    "policy": "DIRECT",
+    "enabled_for_auto_merge": false,
+    "source_project": "blackmatrix7/ios_rule_script",
+    "license_review_required": true
+  }
+]
