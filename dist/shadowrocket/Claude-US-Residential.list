@@ -1,0 +1,12 @@
+# Generated: edit data/domains.json, then run scripts/build.py
+DOMAIN,anthropic.com
+DOMAIN,api.anthropic.com
+DOMAIN,assets-proxy.anthropic.com
+DOMAIN,console.anthropic.com
+DOMAIN,mcp-proxy.anthropic.com
+DOMAIN,s-cdn.anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudeusercontent.com

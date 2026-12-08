@@ -23,6 +23,14 @@
     "rules": 6,
     "sha256": "f98771e47fd7c1a9372f5eceb28f15dc24e875029d75da09a406dd4711bd37b6"
   },
+  "dist/shadowrocket/Claude-US-Residential.list": {
+    "rules": 11,
+    "sha256": "262457efafbf768bada05c6e1993adc00a976bd882fe148ab50eb10a0bf28efb"
+  },
+  "dist/clash/Claude-US-Residential.yaml": {
+    "rules": 11,
+    "sha256": "58ff50f92fd614c9eedf58584eee4783b421ce1ef8ba7d8891f1d0ae02f8be39"
+  },
   "dist/shadowrocket/HongKong-Banks.list": {
     "rules": 1,
     "sha256": "3947388a0c16aefc72be8d890ce8b3075aa14eeae2356591bf4ac5f3a2160bd8"

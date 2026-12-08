@@ -68,5 +68,10 @@
     "mode": "manual-fixed",
     "no_direct_fallback": true,
     "description": "Logical policy only; map to an existing client group, never store node credentials here."
+  },
+  "Claude-US-Residential": {
+    "mode": "manual-fixed",
+    "no_direct_fallback": true,
+    "description": "Claude first-party endpoints only; map to an existing US residential policy in a private client configuration. Shared sign-in and CDN services stay separate."
   }
 }

@@ -654,6 +654,134 @@
       "status": "reviewed-source",
       "shared": false,
       "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "claude.ai",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://code.claude.com/docs/en/desktop#network-access-requirements",
+        "https://code.claude.com/docs/en/network-config#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "claude.com",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://code.claude.com/docs/en/desktop#network-access-requirements",
+        "https://code.claude.com/docs/en/network-config#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "claude.app",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://code.claude.com/docs/en/desktop#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "claudeusercontent.com",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://code.claude.com/docs/en/desktop#network-access-requirements",
+        "https://code.claude.com/docs/en/network-config#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "domain": "claudemcpcontent.com",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://code.claude.com/docs/en/desktop#network-access-requirements",
+        "https://code.claude.com/docs/en/network-config#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "anthropic.com",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://code.claude.com/docs/en/desktop#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "api.anthropic.com",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://code.claude.com/docs/en/desktop#network-access-requirements",
+        "https://code.claude.com/docs/en/network-config#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "assets-proxy.anthropic.com",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://code.claude.com/docs/en/desktop#network-access-requirements",
+        "https://code.claude.com/docs/en/network-config#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "s-cdn.anthropic.com",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://code.claude.com/docs/en/desktop#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "mcp-proxy.anthropic.com",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://code.claude.com/docs/en/network-config#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
+    },
+    {
+      "type": "DOMAIN",
+      "domain": "console.anthropic.com",
+      "policy": "Claude-US-Residential",
+      "evidence": [
+        "https://console.anthropic.com/",
+        "https://code.claude.com/docs/en/network-config#network-access-requirements"
+      ],
+      "status": "reviewed-source",
+      "shared": false,
+      "device_verified": false
     }
   ]
 }
